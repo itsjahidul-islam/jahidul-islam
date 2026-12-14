@@ -1,0 +1,10 @@
+{
+  "name": "datapulse",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "check": "node --check server.js && node --check script.js"
+  }
+}
